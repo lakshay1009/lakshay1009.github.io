@@ -5,180 +5,240 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lakshay</title>
   <meta name="description" content="Lakshay is a B.Tech student in Electrical and Electronics Engineering at BIT Mesra who builds practical web apps that turn everyday problems into useful tools.">
+  <meta name="theme-color" content="#080704">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261224">
-  <script src="script.js?v=20261224" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261224u">
+  <script src="script.js?v=20261224u" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header">
-    <div class="wrap header__inner">
+    <div class="header__inner">
       <a class="header__name" href="#top">Lakshay</a>
       <button class="header__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Main">
         <ul role="list">
-          <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#achievements">Achievements</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" class="frame">
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <h1 id="hero-title">Lakshay</h1>
-        <p class="hero__intro">I build practical web apps that turn everyday problems into useful tools.</p>
-        <p class="hero__meta">B.Tech, Electrical and Electronics Engineering, BIT Mesra</p>
+      <div class="hero__top block">
+        <p class="kicker">Electrical and Electronics Engineering at BIT Mesra</p>
+        <h1 id="hero-title" class="title">Lakshay. <span>Software developer building <span class="nowrap">full-stack</span> web apps.</span></h1>
+        <p class="hero__intro">Two apps live. REST APIs, real-time features and machine learning, with TypeScript, React, Node.js, MongoDB and Python.</p>
+        <p class="hero__open"><mark>Open to software engineering internships or full-time roles.</mark> Graduating in 2027.</p>
         <p class="hero__actions">
-          <a class="button button--fill" href="#projects">See projects</a>
+          <a class="button button--fill" href="resume.pdf">Resume</a>
+          <a class="button" href="mailto:btech10762.23@bitmesra.ac.in">Email me</a>
           <a class="button" href="https://github.com/lakshay1009" rel="me">GitHub</a>
+          <a class="button" href="https://www.linkedin.com/in/lakshay-ab82993b4/" rel="me">LinkedIn</a>
         </p>
       </div>
+      <dl class="proof">
+          <div class="card"><dt><a href="#projects">REST API endpoints in two live apps</a></dt><dd>62</dd></div>
+          <div class="card"><dt><a href="https://leetcode.com/u/do_or_diee/">LeetCode rating, Knight</a></dt><dd>1884</dd></div>
+          <div class="card"><dt>Problems solved across LeetCode and Codeforces</dt><dd>900+</dd></div>
+          <div class="card"><dt>Flipkart GRiD 8.0, national</dt><dd>Semi-finalist</dd></div>
+        </dl>
+    </section>
 
-      <figure class="signal" id="signal" hidden>
-        <canvas class="signal__canvas" aria-hidden="true"></canvas>
-        <figcaption class="wrap signal__bar">
-          <p>Tap the line to add a heartbeat. The dots are peaks found live, an idea from my <a href="#tracemaster">TraceMaster</a> project. The signal is drawn, not patient data.</p>
-          <div class="signal__controls">
-            <span class="signal__count" id="signal-count">0 peaks</span>
-            <button class="button button--small" type="button" id="signal-add">Add a beat</button>
-            <button class="button button--small" type="button" id="signal-play">Pause</button>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" class="visually-hidden">Projects</h2>
+        <article class="project block" id="sellsmart">
+          <p class="kicker">Personal project, full stack</p>
+          <h3 class="title"><b>SellSmart.</b> <span>Shop management that forecasts next month's demand.</span></h3>
+          <a class="shot card" href="https://sellsmart-india.vercel.app/"><img src="images/sellsmart.webp?v=2" width="2560" height="1280" alt="SellSmart home page: Your Shop, Running Itself" loading="lazy"><span class="shot__label">Open the live app</span></a>
+          <div class="project__body">
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Full-stack developer</dd></div>
+              <div><dt>Site</dt><dd><a href="https://sellsmart-india.vercel.app/">sellsmart-india.vercel.app</a></dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/lakshay1009/Sell-Smart">GitHub repository<span class="visually-hidden"> for SellSmart</span></a></dd></div>
+            </dl>
+            <div>
+              <p class="project__point"><mark>19 REST API endpoints</mark> across stock, billing, credit and analytics. A machine learning service <mark>forecasts next month's demand</mark> from six months of sales.</p>
+              <ul class="tags" role="list" aria-label="Built with"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>FastAPI</li><li>scikit-learn</li><li>Clerk</li></ul>
+              <details>
+                <summary>How I built SellSmart</summary>
+                <dl class="story">
+                  <div><dt>Problem</dt><dd>Many small shops run on paper. Stock runs out without warning, and credit is tracked in a notebook.</dd></div>
+                  <div><dt>What I built</dt><dd>One app for stock, billing and credit. Each bill <mark>updates the stock</mark>, and an unpaid bill <mark>opens a credit entry by itself</mark>. Bills can be saved as PDFs or sent on WhatsApp.</dd></div>
+                  <div><dt>How it works</dt><dd>A separate FastAPI service reads the last six months of sales, <mark>forecasts next month's demand</mark> and suggests what to restock.</dd></div>
+                </dl>
+              </details>
+            </div>
           </div>
-          <p class="visually-hidden" role="status" id="signal-status"></p>
-        </figcaption>
-      </figure>
-    </section>
-
-    <section id="about" class="section" aria-labelledby="about-title">
-      <div class="wrap section__grid">
-        <h2 id="about-title">About</h2>
-        <div class="prose">
-          <p>I'm a B.Tech student in Electrical and Electronics Engineering at BIT Mesra, and I build practical web apps. My projects include SellSmart, an inventory and sales management system, and Locora, a hyperlocal community platform.</p>
-          <p>Outside of building apps, I enjoy competitive programming and the challenge of working through algorithmic problems.</p>
-          <p>Next, I'm looking forward to learning Go, going deeper into machine learning and exploring open source.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="wrap section__grid">
-        <h2 id="projects-title">Projects</h2>
-        <div>
-          <details class="project" id="sellsmart" open>
-            <summary>
-              <h3>SellSmart</h3>
-              <span class="project__line">Inventory and sales management for small retailers</span>
-            </summary>
-            <div class="project__body">
-              <ul>
-                <li>Tracks stock as bills are made and warns when a product runs low.</li>
-                <li>Creates multi-item bills, PDF invoices and WhatsApp bill messages.</li>
-                <li>Keeps a credit ledger for unpaid bills and shows sales on a dashboard.</li>
-                <li>Forecasts next month's demand and suggests what to restock.</li>
-              </ul>
-              <p class="project__stack">React, Node.js, Express, MongoDB, Clerk, FastAPI</p>
-              <p class="project__links">
-                <a href="https://sellsmart-india.vercel.app/">Visit SellSmart</a>
-                <a href="https://github.com/lakshay1009/Sell-Smart">SellSmart code</a>
-              </p>
+        </article>
+        <article class="project block" id="locora">
+          <p class="kicker">Team project, backend</p>
+          <h3 class="title"><b>Locora.</b> <span>A neighbourhood app for activities, lost items and local services.</span></h3>
+          <a class="shot card" href="https://locora.sumitksr.xyz/"><img src="images/locora.webp?v=2" width="2560" height="1380" alt="Locora home page: Connect with your block" loading="lazy"><span class="shot__label">Open the live app</span></a>
+          <div class="project__body">
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Backend developer, team of two</dd></div>
+              <div><dt>Site</dt><dd><a href="https://locora.sumitksr.xyz/">locora.sumitksr.xyz</a></dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/lakshay1009/locora">GitHub repository<span class="visually-hidden"> for Locora</span></a></dd></div>
+            </dl>
+            <div>
+              <p class="project__point">I <mark>built the backend</mark>: <mark>43 REST API endpoints</mark>, JWT authentication, geospatial search up to 50 km, and real-time group and private chat.</p>
+              <ul class="tags" role="list" aria-label="Built with"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Socket.IO</li></ul>
+              <details>
+                <summary>How I built Locora</summary>
+                <dl class="story">
+                  <div><dt>Problem</dt><dd>It's hard to know what's happening on your own street, from a morning walk to a lost wallet.</dd></div>
+                  <div><dt>What I built</dt><dd><mark>The backend</mark>, in a team of two. Neighbours can join activities, report lost items and find local services.</dd></div>
+                  <div><dt>How it works</dt><dd>Every post has a location, so MongoDB returns <mark>the nearest results first</mark>. Sign-in uses JWT, and Socket.IO runs the group and private chats.</dd></div>
+                </dl>
+              </details>
             </div>
-          </details>
-
-          <details class="project" id="locora">
-            <summary>
-              <h3>Locora</h3>
-              <span class="project__line">Hyperlocal community platform</span>
-            </summary>
-            <div class="project__body">
-              <ul>
-                <li>Helps neighbours find activities, lost-and-found reports and local services nearby.</li>
-                <li>I built the backend in a team of two developers.</li>
-                <li>Searches by distance using MongoDB geospatial indexes, with JWT sign-in.</li>
-                <li>Runs live activity chat and private lost-and-found chat over Socket.IO.</li>
-              </ul>
-              <p class="project__stack">React, TypeScript, Node.js, Express, MongoDB, Socket.IO</p>
-              <p class="project__links">
-                <a href="https://locora.sumitksr.xyz/">Visit Locora</a>
-                <a href="https://github.com/lakshay1009/locora">Locora code</a>
-              </p>
+          </div>
+        </article>
+        <article class="project block" id="ecg">
+          <p class="kicker">Personal project, machine learning</p>
+          <h3 class="title"><b>ECG Anomaly Detection.</b> <span>Finds abnormal heartbeats by learning normal ones.</span></h3>
+          <div class="shot shot--chart shot--score card">
+              <img src="images/ecg.webp" width="841" height="679" alt="Histogram of reconstruction error. Normal beats sit mostly below the 0.060 threshold and abnormal beats mostly above it" loading="lazy">
+              <dl class="score">
+                <div><dt>Recall</dt><dd>99.8%</dd></div>
+                <div><dt>Accuracy</dt><dd>97.6%</dd></div>
+                <div><dt>F1 score</dt><dd>97.2%</dd></div>
+              </dl>
             </div>
-          </details>
-
-          <details class="project" id="ecg">
-            <summary>
-              <h3>ECG Anomaly Detection</h3>
-              <span class="project__line">Finds abnormal heartbeats by learning normal ones</span>
-            </summary>
-            <div class="project__body">
-              <ul>
-                <li>Trains an autoencoder only on normal beats from the ECG5000 dataset.</li>
-                <li>Flags a beat as abnormal when the model can't rebuild it well.</li>
-                <li>Reached 97.6% accuracy on 1,000 held-out beats.</li>
-              </ul>
-              <p class="project__stack">Python, Keras, scikit-learn</p>
-              <p class="project__links"><a href="https://github.com/lakshay1009/ECG_Anomaly_Detection_Autoencoder">ECG Anomaly Detection code</a></p>
+          <div class="project__body">
+            <dl class="facts">
+              <div><dt>Data</dt><dd>ECG5000, 5,000 heartbeats</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/lakshay1009/ECG_Anomaly_Detection_Autoencoder">GitHub repository<span class="visually-hidden"> for ECG Anomaly Detection</span></a></dd></div>
+            </dl>
+            <div>
+              <p class="project__point">A deep learning autoencoder trained only on normal beats. In testing on 1,000 beats it <mark>caught 423 of 424 abnormal ones</mark>.</p>
+              <ul class="tags" role="list" aria-label="Built with"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li></ul>
+              <details>
+                <summary>How I built ECG Anomaly Detection</summary>
+                <dl class="story">
+                  <div><dt>Problem</dt><dd>Normal heartbeats are easy to collect. Labelled examples of every heart problem aren't.</dd></div>
+                  <div><dt>What I built</dt><dd>An autoencoder trained <mark>only on normal beats</mark>. If it can't rebuild a beat well, it flags that beat as abnormal.</dd></div>
+                  <div><dt>Result</dt><dd>97.6% accuracy on 1,000 held-out beats. It caught <mark>423 of 424 abnormal beats</mark> and wrongly flagged 23 of 576 normal ones. The data comes from one patient, so this is a study project, not a medical tool.</dd></div>
+                </dl>
+              </details>
             </div>
-          </details>
-
-          <details class="project" id="tracemaster">
-            <summary>
-              <h3>TraceMaster</h3>
-              <span class="project__line">Step-by-step heartbeat detection in ECG recordings</span>
-            </summary>
-            <div class="project__body">
-              <ul>
-                <li>Implements the Pan-Tompkins method in Python, with every stage written out and plotted.</li>
-                <li>Marks the Q, R and S points, then measures heart rate and QRS duration.</li>
-              </ul>
-              <p class="project__stack">Python, NumPy, SciPy, WFDB</p>
-              <p class="project__links"><a href="https://github.com/lakshay1009/TraceMaster-QRS-Analytics">TraceMaster code</a></p>
+          </div>
+        </article>
+        <article class="project block" id="tracemaster">
+          <p class="kicker">Personal project, signal processing</p>
+          <h3 class="title"><b>TraceMaster.</b> <span>Measures heart rate from raw ECG recordings.</span></h3>
+          <div class="shot shot--chart shot--score card">
+              <img src="images/tracemaster.webp" width="993" height="393" alt="Ten seconds of ECG with 11 beats, each marked at its Q, R and S points" loading="lazy">
+              <dl class="score">
+                <div><dt>Beats in 10 seconds</dt><dd>11</dd></div>
+                <div><dt>BPM, average heart rate</dt><dd>63.9</dd></div>
+                <div><dt>ms, QRS duration</dt><dd>107</dd></div>
+              </dl>
             </div>
-          </details>
+          <div class="project__body">
+            <dl class="facts">
+              <div><dt>Data</dt><dd>PTB-XL, 12-lead ECG</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/lakshay1009/TraceMaster-QRS-Analytics">GitHub repository<span class="visually-hidden"> for TraceMaster</span></a></dd></div>
+            </dl>
+            <div>
+              <p class="project__point">The Pan-Tompkins algorithm, written stage by stage. It marks each beat in <mark>500 Hz recordings</mark>, then <mark>measures heart rate and QRS duration</mark>.</p>
+              <ul class="tags" role="list" aria-label="Built with"><li>Python</li><li>NumPy</li><li>SciPy</li><li>WFDB</li></ul>
+              <details>
+                <summary>How I built TraceMaster</summary>
+                <dl class="story">
+                  <div><dt>Problem</dt><dd>Ready-made libraries can find heartbeats, but they hide the steps.</dd></div>
+                  <div><dt>What I built</dt><dd>The Pan-Tompkins method in Python, with <mark>every stage written out and plotted</mark>.</dd></div>
+                  <div><dt>Result</dt><dd>In one 10-second recording, it found <mark>11 beats</mark>, an average heart rate of 63.9 BPM and a QRS duration of 107 ms.</dd></div>
+                </dl>
+              </details>
+            </div>
+          </div>
+        </article>
 
-          <h3 class="more__title">Smaller projects</h3>
+        <figure class="signal" id="signal" hidden>
+          <canvas class="signal__canvas" aria-hidden="true"></canvas>
+          <figcaption class="signal__bar">
+            <p>Tap the line to add a heartbeat. The dots are peaks found live, an idea from my <a href="#tracemaster">TraceMaster</a> project. The signal is drawn, not patient data.</p>
+            <div class="signal__controls">
+              <span class="signal__count" id="signal-count">0 peaks</span>
+              <button class="button button--small" type="button" id="signal-add">Add a beat</button>
+              <button class="button button--small" type="button" id="signal-play">Pause</button>
+            </div>
+            <p class="visually-hidden" role="status" id="signal-status"></p>
+          </figcaption>
+        </figure>
+
+        <div class="block">
+          <h3 class="title small-title">Smaller projects</h3>
           <ul class="more" role="list">
-            <li id="eeg"><a href="https://github.com/lakshay1009/EEG_Rhythm_extraction">EEG Rhythm Extraction</a><span>Turns a brain-wave recording into its frequency bands</span><span>Python, SciPy</span></li>
-            <li id="knapsack"><a href="https://github.com/lakshay1009/Genetic_Algorithm_Knapsack_Solver">Genetic Knapsack Solver</a><span>Solves the 0/1 knapsack problem with a genetic algorithm</span><span>Python, pandas</span></li>
-            <li id="snakes"><a href="https://github.com/lakshay1009/Snake-Ladder-Game">Snakes and Ladders Solver</a><span>Finds the fewest dice rolls to win any board</span><span>C++, BFS</span></li>
-            <li id="powerset"><a href="https://github.com/lakshay1009/Power-set-genrator">Power Set Generator</a><span>Lists every subset of a set by backtracking</span><span>C++</span></li>
-            <li id="fraud"><b>Fraud Detection System</b><span>Flags fraudulent transactions in a highly imbalanced dataset</span><span>Python, scikit-learn</span></li>
+          <li id="eeg" class="card"><a href="https://github.com/lakshay1009/EEG_Rhythm_extraction">EEG Rhythm Extraction</a><span>Uses the Fourier transform to reveal brain rhythms hidden under 60 Hz power-line noise</span><span>Python, SciPy</span></li>
+          <li id="knapsack" class="card"><a href="https://github.com/lakshay1009/Genetic_Algorithm_Knapsack_Solver">Genetic Knapsack Solver</a><span>Genetic algorithm that found the best of 1 million+ combinations in 20 generations, checked with dynamic programming</span><span>Python, pandas</span></li>
+          <li id="snakes" class="card"><a href="https://github.com/lakshay1009/Snake-Ladder-Game">Snakes and Ladders Solver</a><span>Finds the fewest dice rolls to win any board</span><span>C++, BFS</span></li>
+          <li id="powerset" class="card"><a href="https://github.com/lakshay1009/Power-set-genrator">Power Set Generator</a><span>Lists every subset of a set by backtracking</span><span>C++</span></li>
+          <li id="fraud" class="card"><b>Fraud Detection System</b><span>Flags fraudulent transactions in a highly imbalanced dataset</span><span>Python, scikit-learn</span></li>
+        </ul>
+        </div>
+    </section>
+
+    <section id="experience" class="block" aria-labelledby="experience-title">
+        <h2 id="experience-title" class="title small-title">Experience and leadership</h2>
+        <div>
+          <article class="job card" id="bossmedia">
+            <div class="job__head"><h3>Web Developer Intern, The Boss Media</h3><p>November 2026–present</p></div>
+            <ul class="job__points">
+              <li>Extended an existing Next.js and PostgreSQL platform with an <mark>admin review workflow</mark>: search, approve, reject or request changes, with role-based access control (RBAC).</li>
+              <li>Handled concurrent admin decisions with conflict checks, so one can't overwrite another, and built a dashboard where users see their review status and notes.</li>
+              <li><mark>Secured image uploads</mark> with authentication, ownership and file-content checks and a 10 MB limit. Added private PDF downloads with links that expire after 60 seconds.</li>
+              <li>Fixed admin authentication and session handling on a second product, and replaced about 14 separate API settings with one shared REST API client.</li>
+            </ul>
+            <ul class="tags" role="list" aria-label="Built with"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Prisma</li><li>PostgreSQL</li></ul>
+          </article>
+          <ul class="wins" role="list">
+            <li class="card"><b>NCC leadership roles</b> as Under Officer and Sergeant</li>
+            <li class="card"><b>Endurance events:</b> completed multiple, including long-distance marathons</li>
           </ul>
         </div>
-      </div>
     </section>
 
-    <section id="skills" class="section" aria-labelledby="skills-title">
-      <div class="wrap section__grid">
-        <h2 id="skills-title">Skills</h2>
+    <section id="skills" class="block" aria-labelledby="skills-title">
+        <h2 id="skills-title" class="title small-title">Skills</h2>
         <div>
           <p class="skills__hint" data-js-only>Pick a highlighted skill to see where I used it.</p>
           <dl class="skills">
             <div><dt>Languages</dt><dd data-skills>
-              <span data-in="snakes powerset">C++</span>
-              <span data-in="sellsmart">JavaScript</span>
-              <span data-in="locora">TypeScript</span>
               <span data-in="sellsmart ecg tracemaster eeg knapsack fraud">Python</span>
+              <span data-in="sellsmart">JavaScript</span>
+              <span data-in="bossmedia locora">TypeScript</span>
+              <span data-in="snakes powerset">C++</span>
               <span>SQL</span>
             </dd></div>
             <div><dt>Web</dt><dd data-skills>
-              <span data-in="sellsmart locora">React</span>
-              <span>Next.js</span>
-              <span data-in="sellsmart locora">Node.js</span>
+              <span data-in="bossmedia sellsmart locora">React</span>
+              <span data-in="bossmedia sellsmart locora">Node.js</span>
               <span data-in="sellsmart locora">Express</span>
               <span data-in="sellsmart locora">REST APIs</span>
-              <span data-in="locora">JWT</span>
               <span data-in="locora">Socket.IO</span>
+              <span data-in="locora">JWT</span>
+              <span data-in="bossmedia">Next.js</span>
+              <span data-in="sellsmart">FastAPI</span>
+              <span data-in="sellsmart">Tailwind CSS</span>
             </dd></div>
-            <div><dt>Data</dt><dd data-skills>
+            <div><dt>Databases</dt><dd data-skills>
               <span data-in="sellsmart locora">MongoDB</span>
-              <span>PostgreSQL</span>
-              <span>Prisma</span>
+              <span data-in="bossmedia">PostgreSQL</span>
+              <span data-in="bossmedia">Prisma</span>
+            </dd></div>
+            <div><dt>ML and data</dt><dd data-skills>
+              <span data-in="ecg">TensorFlow</span>
+              <span data-in="ecg">Keras</span>
+              <span data-in="sellsmart ecg fraud">scikit-learn</span>
               <span data-in="tracemaster eeg fraud">NumPy</span>
               <span data-in="tracemaster eeg">SciPy</span>
               <span data-in="knapsack fraud">Pandas</span>
@@ -197,51 +257,39 @@
           </dl>
           <p class="skills__result" id="skills-result" role="status" data-js-only></p>
         </div>
-      </div>
     </section>
 
-    <section id="education" class="section" aria-labelledby="education-title">
-      <div class="wrap section__grid">
-        <h2 id="education-title">Education</h2>
+    <section id="education" class="block" aria-labelledby="education-title">
+        <h2 id="education-title" class="title small-title">Education</h2>
         <ol class="journey" role="list">
-          <li>
-            <p class="journey__when">2023–present</p>
+          <li class="card">
+            <p class="journey__when">2023–2027</p>
             <div><h3>B.Tech, Electrical and Electronics Engineering</h3><p>BIT Mesra, CGPA 8.2</p></div>
           </li>
-          <li>
+          <li class="card">
             <p class="journey__when">2022</p>
             <div><h3>Intermediate</h3><p>Army Public School</p></div>
           </li>
-          <li>
+          <li class="card">
             <p class="journey__when">2020</p>
             <div><h3>10th</h3><p>Army Public School</p></div>
           </li>
         </ol>
-      </div>
     </section>
 
-    <section id="achievements" class="section section--peach" aria-labelledby="achievements-title">
-      <div class="wrap section__grid">
-        <h2 id="achievements-title">Achievements</h2>
-        <div>
-          <dl class="figures">
-            <div><dt>LeetCode rating, Knight</dt><dd>1884</dd></div>
-            <div><dt>Problems solved across LeetCode and Codeforces</dt><dd>900+</dd></div>
-          </dl>
-          <ul class="wins" role="list">
-            <li><b>National Semi-Finalist</b>, Flipkart GRiD 8.0</li>
-            <li><b>NCC leadership roles</b> as Under Officer and Sergeant</li>
-            <li><b>Endurance events:</b> completed multiple, including long-distance marathons</li>
-          </ul>
+    <section id="about" class="block" aria-labelledby="about-title">
+        <h2 id="about-title" class="title small-title">About</h2>
+        <div class="prose">
+          <p>I study electrical engineering and build software. The two meet in my signal projects, where I write code that <mark>finds heartbeats in ECG recordings</mark> and <mark>flags the abnormal ones</mark>.</p>
+          <p>Outside of building apps, I enjoy competitive programming and the challenge of working through algorithmic problems.</p>
+          <p>Next, I'm looking forward to learning Go, going deeper into machine learning and exploring open source.</p>
         </div>
-      </div>
     </section>
 
-    <section id="reading" class="section" aria-labelledby="reading-title">
-      <div class="wrap section__grid">
-        <h2 id="reading-title">Reading</h2>
+    <section id="reading" class="block" aria-labelledby="reading-title">
+        <h2 id="reading-title" class="title small-title">Reading</h2>
         <div class="reading">
-          <div>
+          <div class="card">
             <h3>Papers</h3>
             <ul role="list">
               <li><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a></li>
@@ -251,7 +299,7 @@
               <li><a href="https://arxiv.org/abs/2106.09685">LoRA: Low-Rank Adaptation of Large Language Models</a></li>
             </ul>
           </div>
-          <div>
+          <div class="card">
             <h3>Blogs</h3>
             <ul role="list">
               <li><a href="https://go.dev/blog/">The Go Blog</a></li>
@@ -260,13 +308,12 @@
             </ul>
           </div>
         </div>
-      </div>
     </section>
 
-    <section id="contact" class="section" aria-labelledby="contact-title">
-      <div class="wrap section__grid">
-        <h2 id="contact-title">Contact</h2>
+    <section id="contact" class="block" aria-labelledby="contact-title">
+        <h2 id="contact-title" class="title small-title">Contact</h2>
         <div>
+          <p class="contact__open">I'm open to software engineering internships or full-time roles.</p>
           <p class="contact__email">
             <a id="email" href="mailto:btech10762.23@bitmesra.ac.in">btech10762.23@bitmesra.ac.in</a>
             <button class="button button--small" type="button" id="copy" data-js-only>Copy email</button>
@@ -279,15 +326,12 @@
             <li><a href="https://codeforces.com/profile/Silver_lining_1009" rel="me">Codeforces</a></li>
           </ul>
         </div>
-      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <p>Lakshay</p>
-      <a href="#top">Back to top</a>
-    </div>
+  <footer class="footer frame">
+    <p>Lakshay</p>
+    <a href="#top">Back to top</a>
   </footer>
 </body>
 </html>

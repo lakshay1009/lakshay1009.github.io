@@ -36,23 +36,9 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 markCurrent();
 
-/* ---------- Projects ---------- */
-/* Links to a collapsed project open it. */
-function openTarget() {
-  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-  if (target && target.matches('details')) target.open = true;
-}
-document.addEventListener('click', (event) => {
-  const link = event.target.closest('a[href^="#"]');
-  const target = link && document.getElementById(link.hash.slice(1));
-  if (target && target.matches('details')) target.open = true;
-});
-window.addEventListener('hashchange', openTarget);
-openTarget();
-
 /* ---------- Skills ---------- */
 const result = $('#skills-result');
-const projectName = (id) => $('h3, a, b', document.getElementById(id)).textContent;
+const placeName = (id) => id === 'bossmedia' ? 'The Boss Media internship' : $('h3 b, a, b', document.getElementById(id)).textContent.replace(/\.$/, '');
 $$('[data-skills] [data-in]').forEach((label) => {
   const button = document.createElement('button');
   button.type = 'button';
@@ -73,12 +59,22 @@ $('.skills').addEventListener('click', (event) => {
   button.dataset.in.split(' ').forEach((id, index) => {
     const link = document.createElement('a');
     link.href = `#${id}`;
-    link.textContent = projectName(id);
+    link.textContent = placeName(id);
     if (index) result.append(', ');
     result.append(link);
     document.getElementById(id).classList.add('is-found');
   });
 });
+
+/* ---------- Cards ---------- */
+/* The gold light inside a card follows the pointer. */
+document.addEventListener('pointermove', (event) => {
+  const card = event.target.closest?.('.card');
+  if (!card) return;
+  const box = card.getBoundingClientRect();
+  card.style.setProperty('--x', `${event.clientX - box.left}px`);
+  card.style.setProperty('--y', `${event.clientY - box.top}px`);
+}, { passive: true });
 
 /* ---------- Copy email ---------- */
 const copy = $('#copy');
@@ -114,9 +110,9 @@ copy.addEventListener('click', async () => {
   const THRESHOLD = 0.5;
   const styles = getComputedStyle(document.documentElement);
   const color = (name) => styles.getPropertyValue(name).trim();
-  const lineColor = color('--link');
-  const dotColor = color('--peach-strong');
-  const gridColor = color('--peach');
+  const lineColor = color('--gold');
+  const dotColor = color('--gold-soft');
+  const gridColor = color('--line');
 
   let width = 0, height = 0, span = 6, now = 0, last = 0, frame = 0, visible = true;
   let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
