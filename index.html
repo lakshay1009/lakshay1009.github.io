@@ -64,14 +64,14 @@
               <div><dt>Code</dt><dd><a href="https://github.com/lakshay1009/Sell-Smart">GitHub repository<span class="visually-hidden"> for SellSmart</span></a></dd></div>
             </dl>
             <div>
-              <p class="project__point"><mark>19 REST API endpoints</mark> across stock, billing, credit and analytics. A machine learning service <mark>forecasts next month's demand</mark> from six months of sales.</p>
+              <p class="project__point"><mark>19 REST API endpoints</mark> across stock, billing, credit and analytics. A separate service <mark>forecasts next month's demand</mark>, tested on two years of public sales data.</p>
               <ul class="tags" role="list" aria-label="Built with"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>FastAPI</li><li>scikit-learn</li><li>Clerk</li></ul>
               <details>
                 <summary>How I built SellSmart</summary>
                 <dl class="story">
                   <div><dt>Problem</dt><dd>Many small shops run on paper. Stock runs out without warning, and credit is tracked in a notebook.</dd></div>
                   <div><dt>What I built</dt><dd>One app for stock, billing and credit. Each bill <mark>updates the stock</mark>, and an unpaid bill <mark>opens a credit entry by itself</mark>. Bills can be saved as PDFs or sent on WhatsApp.</dd></div>
-                  <div><dt>How it works</dt><dd>A separate FastAPI service reads the last six months of sales, <mark>forecasts next month's demand</mark> and suggests what to restock.</dd></div>
+                  <div><dt>How it works</dt><dd>A separate FastAPI service <mark>forecasts next month's demand</mark> and suggests what to restock. I tested it on two years of public sales data and <mark>replaced a regression model</mark> that lost to a simpler method.</dd></div>
                 </dl>
               </details>
             </div>
